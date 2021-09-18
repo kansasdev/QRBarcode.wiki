@@ -1,0 +1,3 @@
+Ta aplikacja nie zbiera, nie przesyła ani nie przetwarza żadnych informacji osobistych, z wyłączeniem informacji technicznych wymaganych przez sklep Microsoft, z którego pobierasz ten program. Aplikacja nie używa informacji osobistych, nie przetwarza i nie ujawnia innym usługom/podmiotom. Jeżeli chciałbyś zgłosić jakieś naruszenie tej polityki, prośba o kontakt mailowy.
+
+This application does not collect or transmit any user’s personal information, with the exception of technical information needed for running application via Microsoft Store. No personal information is used, stored, secured or disclosed by services this application works with. If you would like to report any violations of this policy, please contact us using email
